@@ -22,4 +22,10 @@ class Course extends Model
             'fee'       => 'decimal:2',
         ];
     }
+
+    // A course belongs to a user
+    public function user()
+    {
+        return $this->belongsTo(User::class);
+    }
 }
